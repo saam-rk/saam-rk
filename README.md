@@ -2,6 +2,8 @@
 
 [LM Landing](https://github.com/saam-rk/larping-masters-space-apps) — NASA Space Apps 2026 hackaton team project: CLPS Lunar Mission Browser.
 
+[digimobil-cli](https://github.com/saam-rk/digi-mobil-cli) — Unofficial CLI to check your DIGI data usage, invoices, and lines from the terminal, with an interactive UI and JSON output for scripts and AI agents.
+
 [Bindery](https://github.com/saam-rk/Bindery) — Turn documents into books for Kindle.
 
 [SomnoRoute](https://github.com/saam-rk/SomnoRoute) — An Android alarm for your stop.
